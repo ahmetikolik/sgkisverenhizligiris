@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "SGK Excel Giriş Otomasyonu",
+  "version": "1.0",
+  "description": "Excel'den SGK giriş formuna otomatik veri aktarımı",
+  "permissions": ["scripting", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://uyg.sgk.gov.tr/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "host_permissions": ["https://uyg.sgk.gov.tr/*"]
+}

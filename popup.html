@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>SGK Excel Yükle</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      width: 360px;
+    }
+
+    input[type="file"] {
+      margin-bottom: 10px;
+    }
+
+    #searchInput {
+      width: 100%;
+      padding: 6px;
+      margin-bottom: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    .entry {
+      background-color: #f9f9f9;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      padding: 10px 15px;
+      margin-bottom: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .firma {
+      font-weight: bold;
+      color: #2c3e50;
+      font-size: 15px;
+    }
+
+    .gonder-btn {
+      width: 100px;
+      padding: 6px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      align-self: flex-start;
+    }
+
+    .gonder-btn:hover {
+      background-color: #2980b9;
+    }
+
+    .bilgi {
+      font-size: 13px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <h3>Excel Dosyanızı Seçin</h3>
+  <input type="file" id="excelFile" accept=".xlsx" />
+  <input type="text" id="searchInput" placeholder="Ara..." />
+  <div id="tableContainer"></div>
+
+  <script src="xlsx.full.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
